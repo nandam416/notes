@@ -1,0 +1,11 @@
+git bash to git hub configuration
+git hub and aws configuration
+instance creation
+server login through git installing git server using sudo dnf install git
+commands:
+git init
+gint branch
+git commit -m "message"
+git pull
+git push
+23-10-2025
